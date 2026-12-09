@@ -1,0 +1,39 @@
+.export-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(168, 85, 247, 0.16);
+}
+
+.export-btn {
+  background: #1a1721;
+  color: #e9d5ff;
+  border: 1px solid rgba(168, 85, 247, 0.28);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 120ms ease;
+}
+
+.export-btn:hover {
+  background: #241e30;
+  border-color: rgba(168, 85, 247, 0.55);
+}
+
+.export-btn:active {
+  transform: scale(0.98);
+}
+
+.export-btn--accent {
+  background: rgba(168, 85, 247, 0.16);
+  border-color: rgba(168, 85, 247, 0.5);
+  color: #f3e8ff;
+}
+
+.export-btn--accent:hover {
+  background: rgba(168, 85, 247, 0.28);
+}

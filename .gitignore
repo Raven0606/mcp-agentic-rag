@@ -1,0 +1,10 @@
+venv/
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example
+chroma_db/
+__pycache__/
+*.py[cod]
+.DS_Store

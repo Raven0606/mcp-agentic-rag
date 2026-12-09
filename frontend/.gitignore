@@ -1,0 +1,22 @@
+# Python environments & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js dependencies & build output
+node_modules/
+frontend/dist/
+
+# Environment variables & secrets
+.env
+backend/.env
+
+# Local vector databases (rebuilt via ingest.py)
+mcp_server/faiss_index/
+mcp_server/chroma_db/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

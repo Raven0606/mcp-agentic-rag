@@ -1,0 +1,74 @@
+.side-nav--open {
+  width: 300px;
+}
+
+.side-nav__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 4px;
+  background: #0f0c16;
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  border-radius: 10px;
+}
+
+.side-nav__tab {
+  background: transparent;
+  border: none;
+  color: #c4b5fd;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 7px 8px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.side-nav__tab--active {
+  background: rgba(168, 85, 247, 0.25);
+  color: #faf5ff;
+}
+
+.side-nav__panel {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 2px;
+}
+/* Ensure the sidebar allows the peeking container to sit outside its right edge */
+.side-nav {
+    overflow: visible;
+}
+
+/* Clipping window anchored to the right border of the sidebar */
+.sidebar-robot-peek {
+    position: absolute;
+    left: 100%;
+    bottom: 150px;
+    width: 400px;
+    height: 440px;
+    overflow: hidden;
+    pointer-events: none; /* Prevents blocking clicks on the main page */
+    z-index: 45;
+}
+
+.sidebar-robot-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transform: translateX(-100%) rotate(-8deg);
+    opacity: 0;
+    transition:
+        transform 380ms cubic-bezier(0.34, 1.56, 0.64, 1),
+        opacity 220ms ease;
+    filter: drop-shadow(4px 6px 12px rgba(0, 0, 0, 0.45));
+}
+
+/* Slides out when SideNav is open */
+.sidebar-robot-peek--visible .sidebar-robot-img {
+    transform: translateX(-6px) rotate(0deg);
+    opacity: 1;
+}

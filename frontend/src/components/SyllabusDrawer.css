@@ -1,0 +1,183 @@
+/* Header Row for Title + Syllabus Map Button */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Backdrop & Slide-Over Drawer */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 6, 15, 0.72);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 1000;
+}
+
+.syllabus-drawer {
+  width: min(420px, 92vw);
+  height: 100%;
+  background: #0f0c16;
+  border-left: 1px solid rgba(168, 85, 247, 0.3);
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+  box-shadow: -12px 0 32px rgba(0, 0, 0, 0.55);
+  animation: drawerSlideIn 180ms ease-out;
+}
+
+@keyframes drawerSlideIn {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.drawer-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.drawer-title {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #faf5ff;
+}
+
+.drawer-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.8rem;
+  color: #c4b5fd;
+}
+
+.drawer-close-btn {
+  background: #1a1721;
+  color: #e9d5ff;
+  border: 1px solid rgba(168, 85, 247, 0.28);
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.drawer-close-btn:hover {
+  background: rgba(168, 85, 247, 0.2);
+}
+
+/* Subject Switcher Pills */
+.drawer-subject-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.subject-tab-btn {
+  background: #1a1721;
+  color: #d8b4fe;
+  border: 1px solid rgba(168, 85, 247, 0.22);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.subject-tab-btn--active {
+  background: rgba(168, 85, 247, 0.24);
+  border-color: #a855f7;
+  color: #faf5ff;
+}
+
+.drawer-auto-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: #c4b5fd;
+  cursor: pointer;
+}
+
+/* Unit Accordions & Topic Buttons */
+.drawer-units-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.unit-accordion {
+  background: #1a1721;
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.unit-accordion__summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: #f3e8ff;
+}
+
+.unit-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #f3e8ff;
+  background: rgba(168, 85, 247, 0.28);
+  border: 1px solid rgba(168, 85, 247, 0.45);
+  border-radius: 6px;
+  padding: 2px 7px;
+  flex-shrink: 0;
+}
+
+.unit-topic-list {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.topic-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  background: #130f1c;
+  color: #e9d5ff;
+  border: 1px solid rgba(168, 85, 247, 0.16);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.topic-btn:hover {
+  background: rgba(168, 85, 247, 0.18);
+  border-color: rgba(168, 85, 247, 0.5);
+}
+
+.topic-arrow {
+  color: #a855f7;
+  font-weight: 700;
+  flex-shrink: 0;
+}

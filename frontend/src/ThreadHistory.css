@@ -1,0 +1,141 @@
+/* Multi-Turn Thread Container */
+.thread-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 18px 0 22px;
+}
+
+/* Top Controls Bar for the Active Thread */
+.thread-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #1a1721;
+  border: 1px solid rgba(168, 85, 247, 0.24);
+  border-radius: 12px;
+}
+
+.thread-count {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #e9d5ff;
+  letter-spacing: 0.01em;
+}
+
+.thread-header-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Collapsible Question Outline / History Box */
+.thread-sidebar {
+  background: #14101d;
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.thread-sidebar__title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #c084fc;
+  margin-bottom: 8px;
+}
+
+.thread-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.thread-item-btn {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+  background: #1a1721;
+  color: #f3e8ff;
+  border: 1px solid rgba(168, 85, 247, 0.16);
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 0.84rem;
+  line-height: 1.35;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.thread-item-btn:hover {
+  background: rgba(168, 85, 247, 0.16);
+  border-color: rgba(168, 85, 247, 0.45);
+}
+
+.thread-step {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #a855f7;
+  padding-top: 1px;
+}
+
+.thread-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  line-clamp: 2;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* Stacked Conversation Turns */
+.conversation-thread {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* User Question Card */
+.user-turn-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.16), rgba(26, 23, 33, 0.95));
+  border: 1px solid rgba(168, 85, 247, 0.36);
+  border-left: 3px solid #a855f7;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.turn-badge {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #f3e8ff;
+  background: rgba(168, 85, 247, 0.28);
+  border: 1px solid rgba(168, 85, 247, 0.45);
+  border-radius: 999px;
+  padding: 2px 8px;
+  margin-top: 1px;
+}
+
+.user-turn-text {
+  margin: 0;
+  color: #faf5ff;
+  font-size: 0.94rem;
+  font-weight: 500;
+  line-height: 1.45;
+  word-break: break-word;
+}
